@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificat | SkillAcademy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/site.css">
+    <script src="../js/common.js"></script>
+    <script src="../js/art.js"></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">Skill<span>Academy</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="detail.html">Détail</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="apprentissage.html">Mon apprentissage</a></li>
+            </ul>
+            <a href="formations.html" class="nav-button">Explorer</a>
+        </nav>
+    </header>
+
+    <main class="cert-page" id="certPage">
+
+        <article class="certificate" id="certificate" hidden>
+            <div class="cert-inner">
+                <p class="cert-brand">Skill<span>Academy</span></p>
+                <h1>Certificat de réussite</h1>
+                <p>Ce certificat est décerné à</p>
+                <p class="cert-name" id="certName"></p>
+                <p>pour avoir terminé avec succès la formation</p>
+                <p class="cert-course" id="certCourse"></p>
+                <p class="cert-meta" id="certMeta"></p>
+                <div class="cert-footer">
+                    <div><strong id="certDate"></strong><small>Date de délivrance</small></div>
+                    <div class="cert-seal">🏅</div>
+                    <div><strong id="certRef"></strong><small>Référence</small></div>
+                </div>
+                <p class="cert-disclaimer">Document fictif délivré à titre de démonstration (projet universitaire).</p>
+            </div>
+        </article>
+
+        <div class="cert-actions" id="certActions" hidden>
+            <button type="button" class="btn-primary" id="printBtn">🖨 Imprimer / Enregistrer en PDF</button>
+            <a href="profil.html" class="btn-secondary">Retour au profil</a>
+        </div>
+
+        <div class="detail-card empty-detail" id="certDenied" hidden>
+            <h2 id="deniedTitle">Certificat indisponible</h2>
+            <p id="deniedText"></p>
+            <a href="formations.html" class="btn-primary" id="deniedLink">Retour au catalogue</a>
+        </div>
+
+    </main>
+
+    <footer><p>© 2026 SkillAcademy - Tous droits réservés.</p></footer>
+
+    <script src="../js/courses.js"></script>
+    <script src="../js/certificat.js"></script>
+</body>
+</html>

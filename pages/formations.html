@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillAcademy - Formations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/site.css">
+    <script src="../js/common.js"></script>
+    <script src="../js/art.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                Skill<span>Academy</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="formations.html" class="active">Formations</a></li>
+                <li><a href="detail.html">Détail</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="apprentissage.html">Mon apprentissage</a></li>
+            </ul>
+
+            <a href="formations.html" class="nav-button">
+                Commencer
+            </a>
+
+        </nav>
+    </header>
+
+
+    <main class="catalogue-page">
+
+        <!-- BANNIÈRE -->
+        <section class="catalogue-hero">
+            <div>
+                <span>NOTRE CATALOGUE</span>
+                <h1>Explorez nos <em>formations</em></h1>
+                <p>Découvrez nos formations, développez vos compétences et avancez vers vos objectifs.</p>
+            </div>
+            <div class="catalogue-hero-art arch" id="catalogueArt" aria-hidden="true"></div>
+        </section>
+
+        <section class="catalogue-section catalogue-layout">
+
+            <!-- PANNEAU DE FILTRES -->
+            <aside class="filters-panel" aria-label="Filtres">
+                <div class="filters-head">
+                    <h2>Filtres</h2>
+                    <button type="button" id="resetFilters" class="link-btn">Tout effacer</button>
+                </div>
+
+                <div class="filter-field">
+                    <label for="searchInput">Rechercher</label>
+                    <input type="text" id="searchInput" placeholder="Exemple : JavaScript…">
+                </div>
+
+                <div class="filter-field">
+                    <label for="domainFilter">Domaine</label>
+                    <select id="domainFilter">
+                        <option value="all">Tous les domaines</option>
+                        <option value="Informatique">Informatique</option>
+                        <option value="Business">Business</option>
+                        <option value="Design">Design</option>
+                        <option value="Langues">Langues</option>
+                    </select>
+                </div>
+
+                <div class="filter-field">
+                    <label for="levelFilter">Niveau</label>
+                    <select id="levelFilter">
+                        <option value="all">Tous les niveaux</option>
+                        <option value="Débutant">Débutant</option>
+                        <option value="Intermédiaire">Intermédiaire</option>
+                        <option value="Avancé">Avancé</option>
+                    </select>
+                </div>
+
+                <div class="filter-field">
+                    <label for="sortFilter">Trier par durée</label>
+                    <select id="sortFilter">
+                        <option value="default">Par défaut</option>
+                        <option value="asc">Durée croissante</option>
+                        <option value="desc">Durée décroissante</option>
+                    </select>
+                </div>
+            </aside>
+
+            <!-- RÉSULTATS -->
+            <div class="catalogue-results">
+
+                <div class="category-chips" id="categoryChips" role="group" aria-label="Catégories">
+                    <button type="button" class="chip active" data-domain="all">🔎 Tous</button>
+                    <button type="button" class="chip" data-domain="Informatique">💻 Informatique</button>
+                    <button type="button" class="chip" data-domain="Business">📊 Business</button>
+                    <button type="button" class="chip" data-domain="Design">🎨 Design</button>
+                    <button type="button" class="chip" data-domain="Langues">🌍 Langues</button>
+                </div>
+
+                <div class="catalogue-result">
+                    <h2>Nos formations disponibles</h2>
+                    <p id="resultCount" aria-live="polite">12 formations disponibles</p>
+                </div>
+
+                <div class="catalogue-grid" id="catalogueCourses"></div>
+
+                <p id="noResults" class="no-results" hidden>
+                    Aucune formation ne correspond à votre recherche.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SkillAcademy - Tous droits réservés.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/courses.js"></script>
+    <script src="../js/catalogue.js"></script>
+
+</body>
+</html>

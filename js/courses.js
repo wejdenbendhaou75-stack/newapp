@@ -1,0 +1,42 @@
+// ===== LISTE DES FORMATIONS (données fictives) =====
+// popular : true => affichée dans le carrousel de la page d'accueil
+// moduleTitles : doit contenir exactement "modules" titres
+
+const courses = [
+    { id: 1, title: "HTML et CSS pour débutants", domain: "Informatique", level: "Débutant", duration: 10, modules: 5, popular: true,
+      description: "Apprenez à créer des pages web avec HTML et CSS.", icon: "💻",
+      moduleTitles: ["Introduction au web et à HTML", "Structurer une page : titres, listes, liens", "Images, tableaux et formulaires", "Les bases de CSS : couleurs, texte, boîtes", "Mise en page avec Flexbox et Grid"] },
+    { id: 2, title: "JavaScript moderne", domain: "Informatique", level: "Intermédiaire", duration: 15, modules: 6, popular: true,
+      description: "Découvrez la programmation interactive avec JavaScript.", icon: "⚡",
+      moduleTitles: ["Variables et types de données", "Conditions et boucles", "Fonctions et tableaux", "Manipuler le DOM", "Gérer les événements", "LocalStorage et projet final"] },
+    { id: 3, title: "Python pour débutants", domain: "Informatique", level: "Débutant", duration: 12, modules: 5, popular: true,
+      description: "Apprenez les bases de la programmation Python.", icon: "🐍",
+      moduleTitles: ["Premiers pas avec Python", "Variables et types", "Conditions et boucles", "Listes et dictionnaires", "Fonctions et mini-projet"] },
+    { id: 4, title: "Développement Web Full Stack", domain: "Informatique", level: "Avancé", duration: 25, modules: 8,
+      description: "Découvrez les concepts du développement web complet.", icon: "🌐",
+      moduleTitles: ["Architecture client-serveur", "HTML et CSS responsive", "JavaScript côté client", "Node.js et serveur web", "Concevoir une API REST", "Bases de données", "Authentification et sécurité", "Déploiement d'une application"] },
+    { id: 5, title: "Marketing digital", domain: "Business", level: "Débutant", duration: 8, modules: 4, popular: true,
+      description: "Apprenez à promouvoir une activité sur Internet.", icon: "📈",
+      moduleTitles: ["Les fondamentaux du marketing digital", "Réseaux sociaux et communauté", "SEO et création de contenu", "Mesurer les résultats"] },
+    { id: 6, title: "Gestion de projet", domain: "Business", level: "Intermédiaire", duration: 14, modules: 6,
+      description: "Organisez et gérez efficacement vos projets.", icon: "📊",
+      moduleTitles: ["Cycle de vie d'un projet", "Définir périmètre et objectifs", "Planifier avec un diagramme de Gantt", "Gérer les risques", "Suivi et communication d'équipe", "Introduction aux méthodes agiles"] },
+    { id: 7, title: "Entrepreneuriat", domain: "Business", level: "Débutant", duration: 10, modules: 5, popular: true,
+      description: "Découvrez comment créer et développer une entreprise.", icon: "💼",
+      moduleTitles: ["De l'idée au projet", "Réaliser une étude de marché", "Construire son Business Model Canvas", "Les sources de financement", "Lancement et croissance"] },
+    { id: 8, title: "Comptabilité générale", domain: "Business", level: "Avancé", duration: 18, modules: 7,
+      description: "Découvrez les principes fondamentaux de la comptabilité.", icon: "🧮",
+      moduleTitles: ["Principes comptables", "Bilan et compte de résultat", "Journal et grand livre", "Plan comptable", "Écritures courantes", "Amortissements et provisions", "États financiers"] },
+    { id: 9, title: "Design graphique", domain: "Design", level: "Débutant", duration: 12, modules: 5, popular: true,
+      description: "Apprenez les bases de la création graphique.", icon: "🎨",
+      moduleTitles: ["Principes fondamentaux du design", "Théorie des couleurs", "Typographie", "Composition et mise en page", "Créer une identité visuelle"] },
+    { id: 10, title: "UI/UX Design", domain: "Design", level: "Intermédiaire", duration: 16, modules: 6,
+      description: "Concevez des interfaces modernes et faciles à utiliser.", icon: "🖌️",
+      moduleTitles: ["Comprendre l'expérience utilisateur", "Recherche utilisateur et personas", "Wireframes", "Design d'interface", "Prototypage", "Tests d'utilisabilité"] },
+    { id: 11, title: "Anglais professionnel", domain: "Langues", level: "Intermédiaire", duration: 20, modules: 8,
+      description: "Améliorez votre anglais dans un contexte professionnel.", icon: "🇬🇧",
+      moduleTitles: ["Introducing yourself", "Writing professional emails", "Taking part in meetings", "Phone conversations", "Oral presentations", "Negotiation vocabulary", "Writing reports", "Job interviews"] },
+    { id: 12, title: "Français communication", domain: "Langues", level: "Débutant", duration: 10, modules: 5,
+      description: "Développez vos compétences en communication française.", icon: "🇫🇷",
+      moduleTitles: ["Bases de la communication orale", "Écrire un message clair", "Lire et comprendre un texte", "Argumenter", "Communiquer au travail"] }
+];

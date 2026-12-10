@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon profil | SkillAcademy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/site.css">
+    <script src="../js/common.js"></script>
+    <script src="../js/art.js"></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">Skill<span>Academy</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="detail.html">Détail</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="apprentissage.html">Mon apprentissage</a></li>
+            </ul>
+            <a href="formations.html" class="nav-button">Explorer</a>
+        </nav>
+    </header>
+
+    <main class="learning-section profile-page">
+
+        <section class="learning-header profile-banner">
+            <div class="profile-avatar" data-user-initials>?</div>
+            <div>
+                <h1 data-user-fullname>Utilisateur</h1>
+                <p id="profileEmail"></p>
+                <p id="profileSince"></p>
+            </div>
+            <a href="apprentissage.html" class="btn-light">Mon apprentissage →</a>
+        </section>
+
+        <!-- Badges -->
+        <section class="profile-block">
+            <h2>🏅 Mes badges <small id="badgeCount"></small></h2>
+            <div class="badge-grid" id="badgeGrid"></div>
+        </section>
+
+        <!-- Certificats -->
+        <section class="profile-block">
+            <h2>🎓 Mes certificats</h2>
+            <p class="block-sub">Un certificat s'obtient quand tous les modules sont terminés et qu'un quiz de la formation est réussi (50 % minimum).</p>
+            <div id="certList" class="cert-list"></div>
+        </section>
+
+        <!-- Paramètres -->
+        <section class="profile-block settings-grid">
+
+            <form id="nameForm" class="settings-card" novalidate>
+                <h3>Modifier mon nom</h3>
+                <label for="newName">Nom complet</label>
+                <input type="text" id="newName">
+                <p class="form-message" id="nameMessage" role="status"></p>
+                <button type="submit" class="btn-primary">Enregistrer</button>
+            </form>
+
+            <form id="passwordForm" class="settings-card" novalidate>
+                <h3>Changer le mot de passe</h3>
+                <label for="oldPassword">Mot de passe actuel</label>
+                <input type="password" id="oldPassword" autocomplete="current-password">
+                <label for="newPassword">Nouveau mot de passe (6 caractères min.)</label>
+                <input type="password" id="newPassword" autocomplete="new-password">
+                <p class="form-message" id="passwordMessage" role="status"></p>
+                <button type="submit" class="btn-primary">Mettre à jour</button>
+            </form>
+
+        </section>
+
+        <section class="profile-block danger-zone">
+            <h3>Supprimer mon compte</h3>
+            <p>Efface définitivement ce compte et toutes ses données (progression, quiz, objectif) de ce navigateur.</p>
+            <button type="button" id="deleteAccount" class="danger-btn">Supprimer mon compte</button>
+        </section>
+
+    </main>
+
+    <footer><p>© 2026 SkillAcademy - Tous droits réservés.</p></footer>
+
+    <script src="../js/courses.js"></script>
+    <script src="../js/profil.js"></script>
+</body>
+</html>

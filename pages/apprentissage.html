@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon apprentissage | SkillAcademy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/site.css">
+    <script src="../js/common.js"></script>
+    <script src="../js/art.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">Skill<span>Academy</span></a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="detail.html">Détail</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="apprentissage.html" class="active">Mon apprentissage</a></li>
+            </ul>
+
+            <a href="formations.html" class="nav-button">Explorer</a>
+        </nav>
+    </header>
+
+    <main class="learning-section">
+
+        <section class="learning-header profile-banner">
+            <div class="profile-avatar" data-user-initials>?</div>
+            <div>
+                <h1>Bonjour <span data-user-name>vous</span> 👋</h1>
+                <p>Voici votre espace personnel : formations auxquelles vous êtes inscrit(e), progression et résultats. Données propres à votre compte, enregistrées dans ce navigateur.</p>
+            </div>
+            <a href="formations.html" class="btn-light">Découvrir d'autres cours</a>
+        </section>
+
+        <!-- Statistiques -->
+        <section class="learning-stats" aria-label="Statistiques">
+            <div class="stat-card"><h3>Formations commencées</h3><p id="startedCount">0</p></div>
+            <div class="stat-card"><h3>Formations terminées</h3><p id="completedCount">0</p></div>
+            <div class="stat-card"><h3>Quiz réalisés</h3><p id="quizCount">0</p></div>
+            <div class="stat-card"><h3>Meilleur score</h3><p id="bestScore">0%</p></div>
+        </section>
+
+        <!-- Objectif personnel -->
+        <section class="learning-goal">
+            <h2>Mon objectif personnel</h2>
+            <p>Combien de formations souhaitez-vous terminer ?</p>
+
+            <div class="goal-form">
+                <label for="goalInput" class="sr-only">Nombre de formations</label>
+                <input type="number" id="goalInput" min="1" value="3" placeholder="Nombre de formations">
+                <button id="saveGoalBtn" type="button">Enregistrer</button>
+            </div>
+
+            <p id="goalMessage" role="status"></p>
+
+            <div class="goal-progress"><div id="goalProgressFill"></div></div>
+            <p id="goalProgressText">0 / 3 formations terminées</p>
+        </section>
+
+        <!-- Graphiques -->
+        <section class="learning-charts">
+            <div class="chart-card">
+                <h2>Progression par formation</h2>
+                <div id="progressChart"></div>
+            </div>
+            <div class="chart-card">
+                <h2>Meilleur score par quiz</h2>
+                <div id="scoreChart"></div>
+            </div>
+        </section>
+
+        <!-- Liste des formations -->
+        <section class="my-courses">
+            <h2>Mes formations</h2>
+
+            <div class="learning-filters" role="group" aria-label="Filtrer par statut">
+                <button class="filter-btn active" data-filter="all" aria-pressed="true">Toutes</button>
+                <button class="filter-btn" data-filter="in-progress" aria-pressed="false">En cours</button>
+                <button class="filter-btn" data-filter="completed" aria-pressed="false">Terminées</button>
+                <button class="filter-btn" data-filter="not-started" aria-pressed="false">Non commencées</button>
+            </div>
+
+            <div id="learningCourses" class="learning-courses"></div>
+        </section>
+
+        <!-- Résultats des quiz -->
+        <section class="learning-results">
+            <h2>Mes résultats aux quiz</h2>
+            <div id="quizResults"></div>
+        </section>
+
+        <!-- Données de démonstration -->
+        <section class="demo-panel">
+            <h2>Démonstration</h2>
+            <p>Chargez un jeu de données fictives pour présenter le tableau de bord, ou repartez de zéro. Ces boutons ne modifient que le LocalStorage de ce navigateur.</p>
+            <p id="demoMessage" class="demo-message" role="status"></p>
+            <div class="demo-buttons">
+                <button id="demoBtn" type="button" class="btn-primary">Charger des données de démonstration</button>
+                <button id="resetBtn" type="button" class="btn-secondary">Tout réinitialiser</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SkillAcademy - Tous droits réservés.</p>
+    </footer>
+
+    <script src="../js/courses.js"></script>
+    <script src="../js/apprentissage.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillAcademy - Apprenez autrement</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+    <script src="js/common.js"></script>
+    <script src="js/art.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Skill<span>Academy</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="pages/formations.html">Formations</a></li>
+                <li><a href="pages/detail.html">Détail</a></li>
+                <li><a href="pages/quiz.html">Quiz</a></li>
+                <li><a href="pages/apprentissage.html">Mon apprentissage</a></li>
+            </ul>
+
+            <a href="pages/formations.html" class="nav-button">Commencer</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BANNIÈRE -->
+        <section class="hero-wrap">
+            <div class="hero hero-v2">
+
+                <div class="hero-content">
+                    <span class="hero-badge">👋 Bonjour <strong data-user-name>vous</strong>, prêt(e) à apprendre ?</span>
+
+                    <h1>La plateforme pour apprendre <span class="mark">les compétences de demain</span></h1>
+
+                    <p>Cours en chapitres, exercices corrigés, quiz et certificats : progressez à votre rythme et suivez chaque étape dans votre espace personnel.</p>
+
+                    <form class="hero-search" action="pages/formations.html" method="get" role="search">
+                        <label for="heroSearch" class="sr-only">Rechercher une formation</label>
+                        <input type="search" id="heroSearch" name="q" placeholder="Rechercher : JavaScript, design, anglais…">
+                        <button type="submit" class="btn-primary">Rechercher</button>
+                    </form>
+
+                    <div class="hero-cta">
+                        <a href="pages/formations.html" class="btn-dark">Explorer les formations</a>
+                        <a href="pages/apprentissage.html" class="btn-ghost">Mon espace →</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="arch arch-a" id="heroArtA"></div>
+                    <div class="arch arch-b" id="heroArtB"></div>
+                    <div class="float-chip chip-a">🎓 140 leçons</div>
+                    <div class="float-chip chip-b">✅ Quiz corrigés</div>
+                    <div class="float-chip chip-c">🏅 Certificats</div>
+                    <svg class="deco deco-1" viewBox="0 0 40 40"><path d="M20 2Q20 20 38 20Q20 20 20 38Q20 20 2 20Q20 20 20 2Z" fill="#14112b"/></svg>
+                    <svg class="deco deco-2" viewBox="0 0 40 40"><path d="M20 2Q20 20 38 20Q20 20 20 38Q20 20 2 20Q20 20 20 2Z" fill="#6c47ff"/></svg>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- STATISTIQUES -->
+        <section class="stats-band" aria-label="Chiffres de la plateforme">
+            <div class="stats-inner">
+                <div><strong id="statCourses">12</strong><span>Formations</span></div>
+                <div><strong id="statLessons">140</strong><span>Leçons</span></div>
+                <div><strong id="statQuestions">60</strong><span>Questions de quiz</span></div>
+                <div><strong id="statDomains">4</strong><span>Domaines</span></div>
+            </div>
+        </section>
+
+        <!-- DOMAINES -->
+        <section class="domains" id="domaines">
+            <div class="section-heading" data-reveal>
+                <span>EXPLOREZ NOS DOMAINES</span>
+                <h2>Apprenez ce qui vous passionne</h2>
+                <p>Choisissez un domaine et développez vos compétences.</p>
+            </div>
+
+            <div class="domain-grid">
+                <a class="domain-card" href="pages/formations.html?domain=Informatique" data-reveal>
+                    <div class="domain-art" data-domain="Informatique"></div>
+                    <h3>Informatique</h3>
+                    <p>Programmation et développement web.</p>
+                    <small id="count-Informatique"></small>
+                </a>
+                <a class="domain-card" href="pages/formations.html?domain=Business" data-reveal>
+                    <div class="domain-art" data-domain="Business"></div>
+                    <h3>Business</h3>
+                    <p>Gestion et compétences professionnelles.</p>
+                    <small id="count-Business"></small>
+                </a>
+                <a class="domain-card" href="pages/formations.html?domain=Design" data-reveal>
+                    <div class="domain-art" data-domain="Design"></div>
+                    <h3>Design</h3>
+                    <p>Créativité et conception graphique.</p>
+                    <small id="count-Design"></small>
+                </a>
+                <a class="domain-card" href="pages/formations.html?domain=Langues" data-reveal>
+                    <div class="domain-art" data-domain="Langues"></div>
+                    <h3>Langues</h3>
+                    <p>Apprentissage et communication.</p>
+                    <small id="count-Langues"></small>
+                </a>
+            </div>
+        </section>
+
+        <!-- FORMATIONS POPULAIRES -->
+        <section class="popular-courses">
+            <div class="section-heading" data-reveal>
+                <span>NOS FORMATIONS</span>
+                <h2>Les formations populaires</h2>
+                <p>Découvrez nos formations et choisissez celle qui vous correspond.</p>
+            </div>
+
+            <div class="carousel-container">
+                <button class="carousel-btn" id="prevBtn" aria-label="Formations précédentes">&#10094;</button>
+                <div class="course-grid" id="popularCourses"></div>
+                <button class="carousel-btn" id="nextBtn" aria-label="Formations suivantes">&#10095;</button>
+            </div>
+
+            <div class="view-all">
+                <a href="pages/formations.html" class="btn-primary">Voir toutes les formations →</a>
+            </div>
+        </section>
+
+        <!-- POURQUOI SKILLACADEMY -->
+        <section class="split">
+            <div class="split-art" data-reveal>
+                <div class="arch arch-c" id="splitArt"></div>
+                <span class="dot-deco d1"></span><span class="dot-deco d2"></span>
+            </div>
+            <div class="split-text" data-reveal>
+                <span class="eyebrow">POURQUOI SKILLACADEMY</span>
+                <h2>Une plateforme pensée pour vous faire progresser</h2>
+                <p>Chaque formation est découpée en chapitres clairs, avec des exemples, des exercices et un quiz final pour valider vos acquis.</p>
+                <ul class="feature-list">
+                    <li><span id="featCourses">12</span> formations</li>
+                    <li><span id="featLessons">140</span> leçons</li>
+                    <li><span id="featQuestions">60</span> questions de quiz</li>
+                    <li>Certificats de réussite</li>
+                </ul>
+                <a href="pages/formations.html" class="btn-primary">Explorer les cours</a>
+            </div>
+        </section>
+
+        <!-- COMMENT ÇA MARCHE -->
+        <section class="how-it-works">
+            <div class="section-heading" data-reveal>
+                <span>COMMENT ÇA MARCHE</span>
+                <h2>Trois étapes pour progresser</h2>
+            </div>
+
+            <ol class="steps">
+                <li data-reveal>
+                    <span class="step-number">1</span>
+                    <h3>Choisissez une formation</h3>
+                    <p>Parcourez le catalogue par domaine ou par niveau, puis inscrivez-vous en un clic.</p>
+                </li>
+                <li data-reveal>
+                    <span class="step-number">2</span>
+                    <h3>Suivez les chapitres</h3>
+                    <p>Lisez les leçons, étudiez les exemples et faites les exercices. Marquez chaque module terminé.</p>
+                </li>
+                <li data-reveal>
+                    <span class="step-number">3</span>
+                    <h3>Validez par un quiz</h3>
+                    <p>Testez vos connaissances, consultez la correction et obtenez votre certificat.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- APPEL À L'ACTION -->
+        <section class="cta-banner" data-reveal>
+            <div>
+                <h2>Reprenez là où vous vous êtes arrêté(e)</h2>
+                <p>Retrouvez vos formations, vos résultats de quiz, vos badges et votre objectif personnel.</p>
+            </div>
+            <a href="pages/apprentissage.html" class="btn-dark">Ouvrir mon espace →</a>
+        </section>
+
+    </main>
+
+    <footer><p>© 2026 SkillAcademy - Tous droits réservés.</p></footer>
+
+    <script src="js/courses.js"></script>
+    <script src="js/course-lessons-1.js"></script>
+    <script src="js/course-lessons-2.js"></script>
+    <script src="js/course-lessons-3.js"></script>
+    <script src="js/course-lessons-4.js"></script>
+    <script src="js/quiz-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
